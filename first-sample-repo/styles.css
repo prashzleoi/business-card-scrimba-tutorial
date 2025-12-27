@@ -1,0 +1,21 @@
+.top-heading{
+    color: cadetblue;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    padding: 10%;
+
+}
+.body{
+    background-color: azure;
+    text-align: center;
+}
+.top-para{
+    color: rgb(51, 66, 66);
+    padding: 10%;
+}
+.button{
+    color: cornflowerblue;
+    width: 30%;
+    height: 20%;
+    border-radius:20px ;
+}
